@@ -1,0 +1,196 @@
+ACME FINANCIAL SERVICES — COMPLIANCE GUIDE
+Document ID: CG-REGZ-001
+Title: Regulation Z Compliance Guide for Credit Card Dispute Handling
+Version: 2.8
+Effective Date: March 1, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes & Compliance
+
+==========================================================================
+1. OVERVIEW OF REGULATION Z (CREDIT CARD DISPUTES)
+==========================================================================
+
+Regulation Z implements the Truth in Lending Act (TILA) and establishes procedures for resolving billing errors on open-end credit accounts, primarily credit cards. This guide covers the Company's obligations under Sections 1026.12 (unauthorized use) and 1026.13 (billing error resolution).
+
+Regulation Z applies to:
+  - Credit card purchases (in-store, online, phone, mail order)
+  - Cash advances on credit cards
+  - Balance transfers
+  - Credit card fees and finance charges
+  - Any charge appearing on a credit card periodic statement
+
+==========================================================================
+2. BILLING ERROR TYPES UNDER REGULATION Z
+==========================================================================
+
+Section 1026.13(a) defines the following billing errors:
+
+2.1 Unauthorized Charge
+A charge made by someone who does not have actual, implied, or apparent authority to use the credit card. The consumer's maximum liability for unauthorized use is $50 under Section 1026.12(b), but Company policy provides zero liability for all unauthorized charges.
+
+2.2 Charge for Property or Services Not Accepted
+A charge for goods or services that the consumer either did not accept upon delivery or were not delivered as agreed. Consumer must have made a good-faith attempt to resolve with the merchant before filing a billing error.
+
+2.3 Charge for Property or Services Not as Described
+A charge for goods or services that differ materially from the merchant's description. Quality disputes are valid if the goods or services are significantly below what was represented.
+
+2.4 Incorrect Amount
+A charge reflecting an amount different from the actual price agreed upon by the consumer and merchant.
+
+2.5 Charge on Wrong Date
+A charge posted to the account on a date different from the actual transaction date, resulting in incorrect finance charges.
+
+2.6 Computational Error
+A mathematical or accounting error in the periodic statement, including incorrect calculation of finance charges, minimum payment, or outstanding balance.
+
+2.7 Failure to Post Payment or Credit
+A payment made by the consumer or a credit issued by a merchant that was not properly reflected on the periodic statement.
+
+2.8 Statement Sent to Wrong Address
+A periodic statement not sent to the consumer's current address, provided the consumer gave the Company written notice of an address change at least 20 days before the close of the billing cycle.
+
+==========================================================================
+3. CONSUMER NOTICE REQUIREMENTS
+==========================================================================
+
+3.1 Written Notice Required
+Unlike Regulation E, Regulation Z requires written notice from the consumer. Oral notice alone does not trigger Regulation Z obligations. However, Company policy is to accept oral disputes and assist the consumer in documenting the dispute in writing.
+
+3.2 Content of Notice
+The consumer's written notice must:
+  - Be sent to the address designated for billing inquiries (not the payment address)
+  - Include the consumer's name and account number
+  - Indicate that a billing error exists and the amount
+  - Include the reasons the consumer believes an error exists
+
+3.3 Timing of Notice
+The consumer must send the notice within 60 calendar days after the Company mailed the first periodic statement that reflected the alleged billing error.
+
+==========================================================================
+4. INVESTIGATION TIMELINE
+==========================================================================
+
+4.1 Acknowledgment
+The Company must send written acknowledgment within 30 calendar days of receiving the billing error notice, unless the investigation is completed within that period.
+
+4.2 Investigation and Resolution
+The Company must investigate and resolve the dispute within two complete billing cycles from the date the billing error notice was received, but in no event later than 90 calendar days.
+
+4.3 Timeline Comparison
+
+Action                          | Regulation Z    | Regulation E
+Consumer notice deadline        | 60 days         | 60 days
+Notice format                   | Written         | Oral or written
+Acknowledgment deadline         | 30 days         | Prompt (5 days Company policy)
+Investigation deadline          | 2 billing cycles (max 90 days) | 10 business days (or 45 days with provisional credit)
+Provisional credit required     | No (but amount cannot be collected during investigation) | Yes (within 10 business days)
+
+==========================================================================
+5. PROTECTIONS DURING INVESTIGATION
+==========================================================================
+
+5.1 Collection Restrictions
+During the investigation, the Company:
+  - Cannot attempt to collect the disputed amount
+  - Cannot report the disputed amount as delinquent to credit bureaus
+  - Cannot restrict or close the account solely because of the dispute
+  - May apply the disputed amount against the consumer's credit limit
+
+5.2 Finance Charges
+The Company must not impose finance charges on the disputed amount during the investigation period. If the investigation determines no error occurred, the Company may impose finance charges retroactively.
+
+5.3 Minimum Payment
+The disputed amount may be excluded from the minimum payment calculation during the investigation period.
+
+==========================================================================
+6. RESOLUTION PROCEDURES
+==========================================================================
+
+6.1 Error Confirmed
+If the investigation confirms a billing error:
+  - Correct the billing error and credit the consumer's account
+  - Remove all finance charges, late fees, and other charges related to the error
+  - Send the consumer a written correction notice
+  - Ensure credit bureau reporting reflects the correction
+
+6.2 Error Not Confirmed
+If the investigation determines no billing error occurred:
+  - Send written explanation to the consumer within the required timeframe
+  - Include in the explanation: the amount owed and the date payment is due
+  - Explain that the Company will report the amount as delinquent if not paid
+  - Inform the consumer of the right to request documentation used in the investigation
+  - Allow the consumer 10 days to respond before reporting as delinquent
+  - If consumer continues to dispute, the Company must note that in any credit bureau reporting
+
+6.3 Claims and Defenses (Section 1026.12(c))
+For charges exceeding $50 on transactions within 100 miles of the consumer's address (or within the same state), the consumer may assert claims and defenses against the Company that could be asserted against the merchant. The consumer must first make a good-faith attempt to resolve with the merchant.
+
+This right does not apply to:
+  - Charges under $50
+  - Transactions more than 100 miles from the consumer's billing address (and outside the consumer's state)
+  - Transactions where the consumer has not made a good-faith effort to resolve with the merchant
+
+Note: Many card networks waive the geographic and dollar limitations, and Company policy extends these protections to all credit card transactions regardless of amount or location.
+
+==========================================================================
+7. CHARGEBACK PROCEDURES FOR CREDIT CARDS
+==========================================================================
+
+7.1 Chargeback Initiation
+When a billing error is confirmed and the merchant has not voluntarily credited the account, the Company initiates a chargeback through the applicable card network (Visa, Mastercard, American Express).
+
+7.2 Chargeback Reason Codes (Visa)
+  - 10.1: EMV Liability Shift Counterfeit
+  - 10.2: EMV Liability Shift Non-Counterfeit
+  - 10.3: Other Fraud — Card Present
+  - 10.4: Other Fraud — Card Not Present
+  - 10.5: Visa Fraud Monitoring Program
+  - 11.1: Card Recovery Bulletin
+  - 11.2: Declined Authorization
+  - 11.3: No Authorization
+  - 12.1: Late Presentment
+  - 12.2: Incorrect Transaction Code
+  - 12.3: Incorrect Currency
+  - 12.4: Incorrect Account Number
+  - 12.5: Incorrect Amount
+  - 12.6: Duplicate Processing / Paid by Other Means
+  - 12.7: Invalid Data
+  - 13.1: Merchandise / Services Not Received
+  - 13.2: Cancelled Recurring Transaction
+  - 13.3: Not as Described or Defective
+  - 13.4: Counterfeit Merchandise
+  - 13.5: Misrepresentation
+  - 13.6: Credit Not Processed
+  - 13.7: Cancelled Merchandise / Services
+  - 13.8: Original Credit Transaction Not Accepted
+  - 13.9: Non-Receipt of Cash or Load Transaction Value
+
+7.3 Representment
+Merchants may contest chargebacks through representment, providing evidence that the charge was valid. The Company must review representment evidence and determine whether to accept or escalate to arbitration.
+
+7.4 Arbitration
+If the chargeback dispute cannot be resolved between the Company and the merchant, either party may request arbitration through the card network. The losing party bears the arbitration filing fee plus any applicable penalties.
+
+==========================================================================
+8. COMPLIANCE MONITORING
+==========================================================================
+
+Violations of Regulation Z billing error procedures may result in:
+  - Statutory damages of twice the finance charge (minimum $100, maximum $5,000)
+  - Actual damages
+  - Attorney's fees and court costs
+  - Class action damages
+  - Regulatory enforcement actions
+
+The Compliance Department conducts quarterly audits of Regulation Z dispute handling, focusing on:
+  - Timeliness of acknowledgment letters
+  - Investigation completeness within required billing cycles
+  - Proper handling of disputed amounts during investigation
+  - Accuracy of resolution communications
+  - Credit bureau reporting compliance
+
+==========================================================================
+END OF DOCUMENT
+Contact: compliance@acmefinancial.com
+Next Review Date: March 1, 2026
+==========================================================================

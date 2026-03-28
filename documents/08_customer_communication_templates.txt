@@ -1,0 +1,159 @@
+ACME FINANCIAL SERVICES — COMMUNICATION STANDARDS
+Document ID: CS-COMM-001
+Title: Customer Communication Templates for Dispute Resolution
+Version: 3.0
+Effective Date: January 1, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes & Customer Experience
+
+==========================================================================
+1. DISPUTE ACKNOWLEDGMENT TEMPLATES
+==========================================================================
+
+1.1 Template: Dispute Received — Acknowledgment (REG-E)
+Subject: Your Dispute Has Been Received — Case [CASE_ID]
+
+Dear [CUSTOMER_NAME],
+
+Thank you for contacting us regarding the transaction on your account. We have received your dispute and assigned it Case ID [CASE_ID].
+
+Dispute Details:
+  Transaction Date: [TRANSACTION_DATE]
+  Merchant: [MERCHANT_NAME]
+  Amount: $[AMOUNT]
+  Dispute Type: [DISPUTE_CATEGORY]
+
+We are required to investigate your dispute within 10 business days. If we are unable to complete our investigation within that time, we will issue a provisional credit to your account for the disputed amount while we continue our review.
+
+You can check the status of your dispute at any time through your online account or by calling us at 1-800-XXX-XXXX.
+
+If you have any additional information or documentation that may help us investigate, please submit it through your online account or mail it to the address below.
+
+Sincerely,
+Acme Financial Services Dispute Resolution Team
+
+1.2 Template: Dispute Received — Acknowledgment (REG-Z Credit Card)
+Subject: Your Billing Dispute Has Been Received — Case [CASE_ID]
+
+Dear [CUSTOMER_NAME],
+
+We have received your written notice regarding a billing error on your credit card account. Your dispute has been assigned Case ID [CASE_ID].
+
+Dispute Details:
+  Transaction Date: [TRANSACTION_DATE]
+  Merchant: [MERCHANT_NAME]
+  Amount: $[AMOUNT]
+  Dispute Reason: [DISPUTE_REASON]
+
+During our investigation, you are not required to pay the disputed amount, and we will not report it as delinquent. However, the disputed amount will count toward your credit limit.
+
+We will complete our investigation within two billing cycles (no more than 90 days) and notify you of our findings.
+
+Sincerely,
+Acme Financial Services Dispute Resolution Team
+
+==========================================================================
+2. PROVISIONAL CREDIT TEMPLATES
+==========================================================================
+
+2.1 Template: Provisional Credit Issued
+Subject: Provisional Credit Applied to Your Account — Case [CASE_ID]
+
+Dear [CUSTOMER_NAME],
+
+Our investigation into your dispute (Case ID [CASE_ID]) is continuing. As required by federal regulation, we have issued a provisional credit to your account.
+
+Provisional Credit Details:
+  Amount: $[AMOUNT]
+  Date Applied: [CREDIT_DATE]
+  Account: ending in [LAST_4]
+
+This credit is temporary and will remain on your account while we complete our investigation. You have full access to these funds. If our investigation determines that no error occurred, we will reverse the provisional credit and notify you at least 5 business days in advance.
+
+We expect to complete our investigation by [EXPECTED_COMPLETION_DATE].
+
+Sincerely,
+Acme Financial Services Dispute Resolution Team
+
+==========================================================================
+3. RESOLUTION TEMPLATES
+==========================================================================
+
+3.1 Template: Dispute Resolved in Customer's Favor
+Subject: Your Dispute Has Been Resolved — Case [CASE_ID]
+
+Dear [CUSTOMER_NAME],
+
+We have completed our investigation into your dispute (Case ID [CASE_ID]).
+
+Our Investigation Found:
+Based on our review, we have confirmed the error on your account. A permanent credit of $[AMOUNT] has been applied to your account. Any related finance charges and fees have been reversed.
+
+Resolution Details:
+  Credit Amount: $[AMOUNT]
+  Finance Charges Reversed: $[FIN_CHARGES]
+  Fees Reversed: $[FEES]
+  Date Applied: [RESOLUTION_DATE]
+
+[IF PROVISIONAL CREDIT WAS ISSUED]: The provisional credit previously applied to your account is now permanent.
+
+No further action is needed on your part. If you have any questions, please contact us at 1-800-XXX-XXXX.
+
+Sincerely,
+Acme Financial Services Dispute Resolution Team
+
+3.2 Template: Dispute Denied
+Subject: Results of Our Investigation — Case [CASE_ID]
+
+Dear [CUSTOMER_NAME],
+
+We have completed our investigation into your dispute (Case ID [CASE_ID]).
+
+Our Investigation Found:
+After a thorough review of all available information, we were unable to confirm that an error occurred. The original charge of $[AMOUNT] will remain on your account.
+
+Reasons for Our Decision:
+[EXPLANATION_OF_FINDINGS]
+
+Your Rights:
+  - You may request copies of the documents we relied upon in our investigation by contacting us within 10 business days
+  - You may provide additional information for our review by calling 1-800-XXX-XXXX or writing to us
+  - If you continue to believe an error exists, you may note your disagreement in writing, and we will include your statement in our records
+
+[IF PROVISIONAL CREDIT WAS ISSUED]: The provisional credit of $[AMOUNT] will be reversed from your account on [REVERSAL_DATE]. You will have 5 business days before the reversal is processed.
+
+[FOR REG-Z DISPUTES]: If you do not pay the disputed amount by [DUE_DATE], we may report the amount as delinquent to credit reporting agencies. However, we will also report that you continue to dispute the charge.
+
+Sincerely,
+Acme Financial Services Dispute Resolution Team
+
+==========================================================================
+4. COMMUNICATION TONE AND STYLE GUIDELINES
+==========================================================================
+
+4.1 General Principles
+  - Use clear, plain language — avoid legal jargon when possible
+  - Be empathetic but factual — acknowledge the consumer's frustration without making promises
+  - Be specific — reference exact dates, amounts, and case IDs
+  - Be actionable — tell the consumer what will happen next and what they need to do
+  - Maintain neutrality — do not blame the consumer or the merchant
+
+4.2 Prohibited Phrases
+  - "Your claim has been denied" → Use "Our investigation was unable to confirm an error"
+  - "You are wrong" → Use "The evidence we reviewed indicates..."
+  - "There's nothing we can do" → Use "Here are the options available to you"
+  - "Per our policy" → Use "Under federal regulation" or "To protect your rights"
+  - "Obviously" or "Clearly" → Remove entirely
+  - "We regret to inform you" → Use "We want to share the results of our investigation"
+
+4.3 Channel-Specific Guidelines
+  Phone: Use conversational tone, confirm understanding, offer to send written summary
+  Email/Letter: Professional tone, complete information, include all required disclosures
+  SMS: Status updates only — never communicate resolution details via text message
+  Online Portal: Display full dispute timeline, documents, and resolution details
+
+==========================================================================
+END OF DOCUMENT
+Contact: cx-disputes@acmefinancial.com
+Next Review Date: January 1, 2026
+==========================================================================

@@ -1,0 +1,208 @@
+ACME FINANCIAL SERVICES — INTERNAL POLICY DOCUMENT
+Document ID: POL-DRP-001
+Title: Dispute Resolution Policy
+Version: 4.2
+Effective Date: January 15, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes & Compliance
+Approved By: Sarah Mitchell, SVP Consumer Protection
+
+==========================================================================
+1. PURPOSE AND SCOPE
+==========================================================================
+
+This policy establishes the framework for handling, investigating, and resolving all consumer disputes filed against Acme Financial Services ("the Company"). It applies to all dispute categories including billing disputes, unauthorized transactions, fraud claims, merchant disputes, and service quality complaints across all product lines: credit cards, debit cards, personal loans, and deposit accounts.
+
+All employees involved in dispute processing must comply with this policy. Failure to follow established procedures may result in regulatory penalties, financial losses, and disciplinary action.
+
+==========================================================================
+2. REGULATORY FRAMEWORK
+==========================================================================
+
+All dispute handling must comply with the following regulations:
+
+2.1 Regulation E (Electronic Fund Transfer Act): Governs disputes related to electronic fund transfers including debit card transactions, ATM withdrawals, ACH transfers, and peer-to-peer payments. The Company must investigate and resolve Regulation E disputes within 10 business days of receiving notice. A provisional credit must be issued within 10 business days if the investigation cannot be completed. The investigation period may be extended to 45 calendar days (90 days for new accounts, point-of-sale transactions, or foreign-initiated transfers) if provisional credit is provided.
+
+2.2 Regulation Z (Truth in Lending Act): Governs disputes related to credit card billing errors including unauthorized charges, charges for goods not received, charges for goods not as described, and computational errors. The Company must acknowledge receipt of a billing error notice within 30 calendar days. Investigation and resolution must be completed within two complete billing cycles, not exceeding 90 calendar days.
+
+2.3 Fair Credit Billing Act (FCBA): Requires the Company to promptly credit payments, investigate billing disputes, and refrain from reporting disputed amounts as delinquent during investigation.
+
+2.4 Visa Core Rules and Visa Product and Service Rules: Establishes chargeback rights, timeframes, and evidence requirements for Visa-branded transactions.
+
+2.5 Mastercard Chargeback Guide: Establishes chargeback reason codes, documentation requirements, and arbitration procedures for Mastercard-branded transactions.
+
+==========================================================================
+3. DISPUTE CATEGORIES
+==========================================================================
+
+3.1 UNAUTHORIZED TRANSACTIONS (Category Code: UNAUTH)
+Definition: Transactions the cardholder did not authorize, initiate, or benefit from.
+Subcategories:
+  - UNAUTH-LOST: Lost card used for unauthorized purchases
+  - UNAUTH-STOLEN: Stolen card used for unauthorized purchases
+  - UNAUTH-CNP: Card-not-present fraud (online, phone, mail order)
+  - UNAUTH-COUNTERFEIT: Counterfeit card used at point of sale
+  - UNAUTH-ACCOUNT-TAKEOVER: Account credentials compromised
+  - UNAUTH-NEVER-RECEIVED: Card intercepted before receipt
+
+Liability Rules:
+  - Cardholder liability limited to $50 for unauthorized use reported within 2 business days (Regulation E)
+  - Zero liability for unauthorized credit card transactions reported within 60 days of statement (Regulation Z)
+  - Company absorbs losses exceeding cardholder liability limits
+
+3.2 BILLING DISPUTES (Category Code: BILLING)
+Definition: Errors in billing amount, duplicate charges, or charges for services not rendered.
+Subcategories:
+  - BILLING-DUPLICATE: Same transaction charged more than once
+  - BILLING-WRONG-AMOUNT: Charged amount differs from agreed price
+  - BILLING-NOT-RECEIVED: Goods or services paid for but not received
+  - BILLING-NOT-AS-DESCRIBED: Goods or services significantly different from description
+  - BILLING-CANCELLED: Recurring charge after cancellation
+  - BILLING-CREDIT-NOT-POSTED: Merchant promised refund but credit not received
+  - BILLING-COMPUTATIONAL: Mathematical or computational error on statement
+
+3.3 FRAUD CLAIMS (Category Code: FRAUD)
+Definition: Transactions resulting from criminal activity including identity theft, phishing, social engineering, or account takeover.
+Subcategories:
+  - FRAUD-IDENTITY-THEFT: Account opened or used by someone other than the account holder
+  - FRAUD-PHISHING: Credentials obtained through deceptive communications
+  - FRAUD-SKIMMING: Card data captured through skimming devices
+  - FRAUD-SYNTHETIC: Fraudulent account created using fabricated identity
+  - FRAUD-FIRST-PARTY: Cardholder disputes legitimate transaction (friendly fraud)
+
+3.4 MERCHANT DISPUTES (Category Code: MERCHANT)
+Definition: Disputes arising from merchant actions, policies, or failures.
+Subcategories:
+  - MERCHANT-QUALITY: Product or service quality below reasonable expectations
+  - MERCHANT-RETURN-REFUSED: Merchant refuses valid return request
+  - MERCHANT-CLOSED: Merchant closed before fulfilling obligation
+  - MERCHANT-TERMS: Merchant did not honor advertised terms
+  - MERCHANT-SUBSCRIPTION: Unauthorized subscription enrollment or renewal
+
+==========================================================================
+4. DISPUTE INTAKE PROCEDURES
+==========================================================================
+
+4.1 Channels for Dispute Filing:
+  - Telephone: Customer service center (24/7 availability)
+  - Online: Customer portal dispute form
+  - Mobile App: In-app dispute submission
+  - Written: Mailed dispute notice to PO Box 15088, Wilmington, DE 19850
+  - Branch: In-person at any company branch location
+
+4.2 Required Information at Intake:
+  - Full account holder name and account number
+  - Transaction date, amount, and merchant name
+  - Description of the dispute (why the charge is disputed)
+  - Whether the cardholder has attempted to resolve with the merchant
+  - Whether the card is still in the cardholder's possession
+  - Supporting documentation (if available at time of filing)
+
+4.3 Intake Processing:
+  - Assign unique case ID (format: DSP-YYYY-NNNNNNN)
+  - Classify dispute category and subcategory per Section 3
+  - Determine applicable regulation (Reg E, Reg Z, or card network rules)
+  - Calculate investigation deadline based on applicable regulation
+  - Assess provisional credit eligibility per POL-PC-001
+  - Send written acknowledgment within 5 business days of receipt
+
+==========================================================================
+5. INVESTIGATION PROCEDURES
+==========================================================================
+
+5.1 Initial Assessment (Day 1-3):
+  - Verify cardholder identity and account standing
+  - Review transaction details in core processing system
+  - Check for prior disputes on same transaction or merchant
+  - Determine if merchant has already issued a credit
+  - Flag potential friendly fraud indicators (see Section 5.4)
+  - Assign case to appropriate investigation team based on category
+
+5.2 Evidence Gathering (Day 3-10):
+  - Request transaction records from payment processor
+  - Obtain signed receipts or delivery confirmation from merchant
+  - Review IP address, device, and geolocation data for CNP transactions
+  - Pull card usage patterns for unauthorized transaction claims
+  - Contact merchant for their version of events if applicable
+  - Request cardholder to provide additional documentation if needed
+
+5.3 Investigation Analysis (Day 10-30):
+  - Compare cardholder's claim against gathered evidence
+  - Assess credibility based on transaction patterns, account history
+  - Apply dispute category-specific investigation criteria
+  - Document findings in case management system
+  - Prepare resolution recommendation
+
+5.4 Friendly Fraud Indicators:
+The following patterns may indicate first-party fraud (friendly fraud):
+  - Multiple disputes filed within 90 days
+  - Disputed transaction at a merchant where cardholder has prior successful transactions
+  - Shipping address matches cardholder address for "not received" claims
+  - Digital goods or services that cannot be returned
+  - Dispute filed after merchant's return policy window
+  - Cardholder initially recognized the transaction, then changed claim
+  - Pattern of disputing after using merchant's service (e.g., hotel stay, ride-share)
+
+When friendly fraud is suspected, escalate to the Special Investigations Unit (SIU) per POL-ESC-001.
+
+==========================================================================
+6. RESOLUTION AND COMMUNICATION
+==========================================================================
+
+6.1 Resolution Outcomes:
+  - RESOLVED-CUSTOMER-FAVOR: Full or partial credit issued to cardholder
+  - RESOLVED-COMPANY-FAVOR: Dispute denied, original charge stands
+  - RESOLVED-MERCHANT-CREDIT: Merchant voluntarily issued credit
+  - RESOLVED-CHARGEBACK-WON: Chargeback successful against merchant
+  - RESOLVED-CHARGEBACK-LOST: Chargeback reversed by network arbitration
+  - RESOLVED-WITHDRAWN: Cardholder withdrew dispute
+
+6.2 Communication Requirements:
+  - Written resolution notice must be sent within 3 business days of resolution
+  - Notice must include: resolution outcome, explanation, cardholder's right to request documentation
+  - If dispute is denied, notice must explain the cardholder's right to dispute the resolution
+  - Provisional credits reversed due to denial must include 5 business days notice before reversal
+
+6.3 Record Retention:
+  - All dispute records must be retained for 7 years from resolution date
+  - Records must include: original dispute filing, all evidence gathered, investigation notes, resolution documentation, and all cardholder communications
+  - Records must be stored in the Document Management System (DMS) and linked to the case in the Case Management System (CMS)
+
+==========================================================================
+7. PERFORMANCE METRICS AND REPORTING
+==========================================================================
+
+7.1 Key Performance Indicators:
+  - Average resolution time (target: under 15 business days)
+  - Provisional credit issuance rate within required timeframes (target: 100%)
+  - Customer satisfaction score for dispute resolution (target: 4.2/5.0)
+  - Chargeback win rate (target: above 65%)
+  - Regulatory examination findings related to disputes (target: zero critical findings)
+  - Repeat dispute rate (target: below 8%)
+
+7.2 Monthly Reporting:
+  - Dispute volume by category and subcategory
+  - Resolution outcomes breakdown
+  - Average resolution time by category
+  - Provisional credit exposure
+  - Chargeback volume and win/loss rates
+  - Escalation volume and reasons
+  - Quality assurance scores
+
+==========================================================================
+8. TRAINING AND COMPLIANCE
+==========================================================================
+
+All dispute resolution staff must complete:
+  - Initial training program (40 hours) before handling disputes independently
+  - Annual Regulation E and Regulation Z refresher training
+  - Quarterly case study reviews with management
+  - Annual compliance certification examination (minimum score: 85%)
+
+This policy is reviewed annually and updated as needed to reflect regulatory changes, operational improvements, and audit findings.
+
+==========================================================================
+END OF DOCUMENT
+Contact: disputes-policy@acmefinancial.com
+Next Review Date: January 15, 2026
+==========================================================================

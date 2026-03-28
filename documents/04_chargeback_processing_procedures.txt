@@ -1,0 +1,196 @@
+ACME FINANCIAL SERVICES — STANDARD OPERATING PROCEDURE
+Document ID: SOP-CBK-001
+Title: Chargeback Processing Procedures
+Version: 5.0
+Effective Date: February 1, 2025
+Classification: Internal Use Only
+Department: Chargeback Operations
+
+==========================================================================
+1. CHARGEBACK LIFECYCLE
+==========================================================================
+
+1.1 Phase 1: First Chargeback (Day 0-30)
+The Company files a chargeback with the acquiring bank through the card network when:
+  - A valid billing error or unauthorized transaction is confirmed
+  - The merchant has not voluntarily issued a credit within 15 business days of notification
+  - The dispute falls within the network's chargeback time limits
+
+Filing Requirements:
+  - Correct reason code selection per card network rules
+  - Supporting documentation (cardholder statement, transaction records)
+  - Filed within network timeframes (typically 120 calendar days from transaction date)
+  - Dollar amount must match the disputed transaction amount (partial chargebacks permitted)
+
+1.2 Phase 2: Merchant Representment (Day 30-45)
+The merchant's acquiring bank may represent (contest) the chargeback by providing:
+  - Proof of valid authorization (signed receipt, AVS match, 3D Secure)
+  - Proof of delivery (tracking number, delivery confirmation, IP logs)
+  - Terms and conditions accepted by the cardholder
+  - Communication records between merchant and cardholder
+  - Cancellation or refund policy disclosure
+
+Upon receiving representment:
+  - Review evidence within 5 business days
+  - If evidence is compelling: accept representment, notify cardholder, reverse credit
+  - If evidence is insufficient: proceed to pre-arbitration
+
+1.3 Phase 3: Pre-Arbitration (Day 45-60)
+If the Company disagrees with the representment:
+  - File a pre-arbitration case with additional evidence
+  - Include a detailed written explanation of why representment evidence is insufficient
+  - Merchant has 30 days to accept or escalate to arbitration
+
+1.4 Phase 4: Arbitration (Day 60-90)
+If pre-arbitration fails:
+  - Either party may file for network arbitration
+  - Filing fees: Visa $500, Mastercard $500 (borne by losing party)
+  - Network makes final, binding decision
+  - Typical resolution: 30-60 days from filing
+
+==========================================================================
+2. REASON CODE SELECTION GUIDE
+==========================================================================
+
+Proper reason code selection is critical. Incorrect reason codes result in automatic rejection.
+
+2.1 Fraud-Related Chargebacks
+Use when the cardholder did not authorize or participate in the transaction.
+
+Scenario: Card stolen and used at POS
+  Visa: 10.4 (Other Fraud - Card Not Present) or 10.3 (Card Present)
+  Mastercard: 4837 (No Cardholder Authorization)
+
+Scenario: Card number used online without authorization
+  Visa: 10.4 (Other Fraud - Card Not Present)
+  Mastercard: 4863 (Cardholder Does Not Recognize)
+
+Scenario: Counterfeit card used at chip-enabled terminal
+  Visa: 10.1 (EMV Liability Shift Counterfeit)
+  Mastercard: 4870 (Chip Liability Shift)
+
+2.2 Consumer Dispute Chargebacks
+Use when the cardholder authorized the transaction but disputes the outcome.
+
+Scenario: Merchandise not received
+  Visa: 13.1 (Merchandise/Services Not Received)
+  Mastercard: 4855 (Goods or Services Not Provided)
+
+Scenario: Merchandise significantly not as described
+  Visa: 13.3 (Not as Described or Defective)
+  Mastercard: 4853 (Cardholder Dispute)
+
+Scenario: Duplicate charge
+  Visa: 12.6 (Duplicate Processing)
+  Mastercard: 4834 (Duplicate Processing)
+
+Scenario: Recurring charge after cancellation
+  Visa: 13.2 (Cancelled Recurring Transaction)
+  Mastercard: 4841 (Cancelled Recurring Transaction)
+
+Scenario: Credit not received from merchant
+  Visa: 13.6 (Credit Not Processed)
+  Mastercard: 4860 (Credit Not Processed)
+
+2.3 Processing Error Chargebacks
+Use when the transaction processing itself contained an error.
+
+Scenario: Wrong amount charged
+  Visa: 12.5 (Incorrect Amount)
+  Mastercard: 4831 (Transaction Amount Differs)
+
+Scenario: Transaction processed on wrong account
+  Visa: 12.4 (Incorrect Account Number)
+  Mastercard: 4834 (Duplicate Processing)
+
+==========================================================================
+3. DOCUMENTATION REQUIREMENTS
+==========================================================================
+
+3.1 Required for All Chargebacks
+  - Signed or electronic dispute form from cardholder
+  - Transaction detail from core processing system
+  - Case notes documenting investigation steps
+  - Applicable reason code documentation
+
+3.2 Additional Documentation by Category
+
+Unauthorized Transactions:
+  - Cardholder's written statement denying authorization
+  - Card status (active, blocked, reported lost/stolen)
+  - PIN usage history and chip/contactless authentication records
+  - Device and IP data for online transactions
+  - Police report (requested but not required)
+
+Merchandise Not Received:
+  - Cardholder's statement of non-receipt
+  - Expected delivery date from merchant
+  - Tracking information (if available)
+  - Evidence of cardholder's attempt to contact merchant
+
+Not as Described:
+  - Cardholder's description of what was received vs. what was expected
+  - Merchant's product description or advertisement
+  - Photos of received merchandise (if applicable)
+  - Evidence of return attempt
+
+Cancelled Recurring:
+  - Cancellation confirmation from merchant (if available)
+  - Cardholder's statement of cancellation date and method
+  - History of recurring charges on the account
+  - Evidence of cardholder's attempt to cancel
+
+==========================================================================
+4. CHARGEBACK AMOUNT LIMITS AND PARTIAL CHARGEBACKS
+==========================================================================
+
+4.1 Full Chargebacks
+The chargeback amount equals the original transaction amount. Use for:
+  - Unauthorized transactions (full amount disputed)
+  - Merchandise not received (full amount disputed)
+  - Duplicate charges (second occurrence)
+
+4.2 Partial Chargebacks
+The chargeback amount is less than the original transaction. Use for:
+  - Incorrect amount (difference between charged and correct amount)
+  - Partial merchandise not received (proportional amount)
+  - Partial credit not processed (difference between promised and received credit)
+  - Quality disputes where partial value was received
+
+4.3 Multiple Chargebacks for Same Merchant
+When a cardholder has multiple disputed transactions with the same merchant:
+  - Each transaction requires a separate chargeback filing
+  - Use consistent reason codes across related chargebacks
+  - Document the relationship between transactions in case notes
+  - Monitor for potential friendly fraud patterns
+
+==========================================================================
+5. CHARGEBACK MONITORING AND COMPLIANCE
+==========================================================================
+
+5.1 Network Monitoring Programs
+Card networks monitor chargeback ratios and may impose penalties:
+
+Visa Dispute Monitoring Program (VDMP):
+  - Standard threshold: 0.9% dispute ratio AND 100 disputes per month
+  - Excessive threshold: 1.8% dispute ratio AND 1,000 disputes per month
+  - Penalties: Fines ranging from $25,000 to $100,000 per month
+
+Mastercard Excessive Chargeback Program (ECP):
+  - Threshold: 1.5% chargeback ratio AND 100 chargebacks per month
+  - Penalties: Assessment fees and potential restrictions
+
+5.2 Internal Monitoring
+The Chargeback Operations team monitors:
+  - Daily chargeback volume and dollar amount
+  - Win/loss rates by reason code category
+  - Average processing time per chargeback phase
+  - Representment acceptance rate
+  - Arbitration outcomes and costs
+  - Top merchants by chargeback volume
+
+==========================================================================
+END OF DOCUMENT
+Contact: chargeback-ops@acmefinancial.com
+Next Review Date: February 1, 2026
+==========================================================================

@@ -1,0 +1,200 @@
+ACME FINANCIAL SERVICES — COMPLIANCE GUIDE
+Document ID: CG-REGE-001
+Title: Regulation E Compliance Guide for Dispute Handling
+Version: 3.1
+Effective Date: March 1, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes & Compliance
+
+==========================================================================
+1. OVERVIEW OF REGULATION E
+==========================================================================
+
+Regulation E implements the Electronic Fund Transfer Act (EFTA) and establishes the rights, liabilities, and responsibilities of participants in electronic fund transfer systems. This guide provides operational procedures for handling disputes that fall under Regulation E jurisdiction.
+
+Regulation E applies to the following transaction types:
+  - Debit card point-of-sale purchases
+  - ATM withdrawals and deposits
+  - Direct deposits and preauthorized transfers
+  - Telephone-initiated transfers
+  - ACH (Automated Clearing House) transfers
+  - Peer-to-peer (P2P) payment transactions (Zelle, Venmo linked to bank accounts)
+  - Recurring automatic payments from checking or savings accounts
+
+Regulation E does NOT apply to:
+  - Credit card transactions (governed by Regulation Z)
+  - Wire transfers (governed by Regulation J and UCC Article 4A)
+  - Check transactions (governed by UCC Articles 3 and 4)
+  - Securities and commodities transfers
+
+==========================================================================
+2. ERROR TYPES COVERED UNDER REGULATION E
+==========================================================================
+
+Section 1005.11 defines the following as "errors" that trigger investigation obligations:
+
+2.1 Unauthorized Electronic Fund Transfer
+An EFT from a consumer's account initiated by a person other than the consumer without actual authority to initiate the transfer and from which the consumer receives no benefit. Includes transactions made with lost, stolen, or counterfeit debit cards and unauthorized ACH debits.
+
+2.2 Incorrect Electronic Fund Transfer
+An EFT credited or debited to the consumer's account in an incorrect amount, or a transfer to or from the wrong account.
+
+2.3 Computational or Bookkeeping Error
+An error made by the financial institution relating to an EFT, including mathematical errors in computing account balances.
+
+2.4 Omission of EFT from Periodic Statement
+A transfer that should appear on the consumer's periodic statement but was not included.
+
+2.5 Receipt of Incorrect Amount from ATM
+A consumer who received less cash from an ATM than the amount debited to the account.
+
+2.6 Unauthorized Preauthorized Transfer
+A preauthorized transfer that was not properly authorized or was revoked by the consumer.
+
+==========================================================================
+3. CONSUMER NOTIFICATION REQUIREMENTS
+==========================================================================
+
+3.1 Timing of Consumer Notice
+The consumer must notify the Company of an error within 60 calendar days after the Company sent the first periodic statement containing the error. Notices received after 60 days do not trigger Regulation E investigation obligations, but may still be processed under card network rules or company policy.
+
+3.2 Form of Notice
+Consumer notice may be oral or written. The Company may require written confirmation of an oral notice within 10 business days, but cannot delay the investigation pending written confirmation.
+
+3.3 Required Information from Consumer
+The consumer's notice must include:
+  - Consumer's name and account number
+  - Description of the error (type, amount, date)
+  - Why the consumer believes an error occurred
+
+The Company cannot require the consumer to use a specific form, complete an affidavit, or file a police report as a condition of investigating the error. However, the Company may request these items voluntarily.
+
+==========================================================================
+4. INVESTIGATION TIMELINE AND PROCEDURES
+==========================================================================
+
+4.1 Standard Investigation Timeline
+
+Day 0: Error notice received from consumer
+Day 1: Begin investigation, send written acknowledgment
+Day 1-10: Complete investigation OR issue provisional credit
+Day 10: If investigation not complete, issue provisional credit and notify consumer
+Day 10-45: Continue investigation (extended period)
+Day 45: Complete investigation and send final resolution
+
+4.2 Extended Investigation Timelines
+The investigation period extends from 45 to 90 calendar days for:
+  - New accounts (open less than 30 days)
+  - Point-of-sale debit card transactions
+  - Transactions initiated outside the United States
+
+4.3 Provisional Credit Rules
+If the investigation cannot be completed within 10 business days:
+  - Issue provisional credit for the disputed amount (including finance charges and fees)
+  - Provisional credit must be available to the consumer within 10 business days
+  - Notify the consumer in writing that provisional credit has been issued
+  - Notify the consumer of the amount and date of the provisional credit
+  - Consumer has full use of provisionally credited funds
+
+4.4 Investigation Requirements
+The Company must conduct a reasonable investigation, which includes:
+  - Reviewing its own records for the transaction in question
+  - Requesting relevant documentation from third parties (merchants, processors)
+  - Reviewing the consumer's account activity for patterns
+  - Considering the consumer's statements and any evidence provided
+  - Applying industry-standard fraud detection analysis
+
+The investigation must be thorough and impartial. The Company cannot presume the consumer's claim is invalid simply because the transaction was authorized by PIN entry or chip authentication.
+
+==========================================================================
+5. CONSUMER LIABILITY LIMITS
+==========================================================================
+
+5.1 Liability Based on Timing of Notice
+
+If consumer notifies within 2 business days of learning of loss/theft:
+  - Maximum liability: $50
+
+If consumer notifies after 2 business days but within 60 days of statement:
+  - Maximum liability: $500
+
+If consumer fails to notify within 60 days of statement:
+  - Unlimited liability for unauthorized transfers occurring after the 60-day period
+
+5.2 Liability Exceptions
+  - Zero liability applies when the unauthorized transfer did not involve a lost or stolen access device (e.g., unauthorized ACH debit, account takeover without card)
+  - Company may not impose liability if the consumer's failure to provide timely notice was due to extenuating circumstances (e.g., extended travel, hospitalization)
+
+5.3 Liability for Negligence
+Consumer negligence (such as writing PIN on card or sharing credentials) does NOT increase liability beyond the limits specified above. Negligence is NOT a basis for denying a Regulation E claim.
+
+==========================================================================
+6. RESOLUTION COMMUNICATION REQUIREMENTS
+==========================================================================
+
+6.1 If Error Is Confirmed (Resolved in Consumer's Favor)
+  - Correct the error within 1 business day of determination
+  - Send written notice of correction to consumer
+  - Include the amount and date of correction
+  - If provisional credit was issued, it becomes permanent
+
+6.2 If No Error Found (Resolved Against Consumer)
+  - Send written explanation within 3 business days of determination
+  - Include: the explanation of investigation findings and conclusion
+  - Include: consumer's right to request copies of documents relied upon
+  - If provisional credit was issued, notify consumer that it will be reversed
+  - Allow 5 business days before reversing provisional credit
+  - Notify consumer of the date and amount of the reversal
+  - Notify consumer of any fees that will be reimposed
+
+6.3 Documentation Retention
+  - Retain all investigation documentation for not less than 2 years
+  - Company policy requires 7-year retention (exceeds regulatory minimum)
+  - Make documents available to consumer upon request within 10 business days
+
+==========================================================================
+7. SPECIAL SCENARIOS
+==========================================================================
+
+7.1 Preauthorized Recurring Transfers
+When a consumer revokes authorization for a preauthorized recurring transfer:
+  - Revocation is effective if received at least 3 business days before the scheduled transfer
+  - The Company must block subsequent transfers after receiving valid revocation
+  - If a transfer occurs after valid revocation, it is treated as an unauthorized transfer
+  - The Company is liable for the unauthorized transfer plus any resulting fees
+
+7.2 Remittance Transfers
+International remittance transfers exceeding $15 are subject to additional error resolution procedures under Regulation E Subpart B:
+  - 180-day error resolution period (instead of 60 days)
+  - Additional error types include: failure to make funds available by stated date, wrong amount delivered to recipient
+  - Company must provide a receipt with specific disclosures including exchange rate, fees, and total amount to recipient
+
+7.3 Gift Cards and Prepaid Accounts
+Prepaid accounts are subject to modified Regulation E provisions:
+  - Error resolution rights apply to registered prepaid accounts
+  - Unregistered prepaid accounts have limited error resolution rights
+  - Financial institutions must provide periodic statements or account activity access
+
+==========================================================================
+8. COMPLIANCE MONITORING
+==========================================================================
+
+The Compliance Department monitors Regulation E compliance through:
+  - Monthly audit of provisional credit issuance timeliness
+  - Quarterly review of investigation completeness and quality
+  - Annual review of consumer notification letters for regulatory compliance
+  - Tracking of regulatory examination findings and remediation
+  - Analysis of consumer complaints related to dispute handling
+
+Violations of Regulation E may result in:
+  - Individual liability up to $1,000 per consumer
+  - Class action liability up to $500,000 or 1% of net worth
+  - Actual damages suffered by the consumer
+  - Court costs and attorney fees
+  - Regulatory enforcement actions and civil money penalties
+
+==========================================================================
+END OF DOCUMENT
+Contact: compliance@acmefinancial.com
+Next Review Date: March 1, 2026
+==========================================================================

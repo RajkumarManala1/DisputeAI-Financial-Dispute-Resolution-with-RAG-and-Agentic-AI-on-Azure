@@ -1,0 +1,153 @@
+ACME FINANCIAL SERVICES — OPERATIONAL GUIDE
+Document ID: OG-ESC-001
+Title: Escalation Matrix and SLA Guide for Dispute Resolution
+Version: 2.5
+Effective Date: January 15, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes Operations
+
+==========================================================================
+1. ESCALATION TIERS
+==========================================================================
+
+1.1 Tier 1: Frontline Dispute Analyst
+Handles: Standard disputes up to $2,500 with clear-cut evidence
+Authority: Issue credits up to $500 without supervisor approval
+SLA: Initial response within 24 hours of case assignment
+Escalation Trigger: Dispute exceeds $2,500, requires merchant investigation, or involves repeat claimant
+
+1.2 Tier 2: Senior Dispute Analyst
+Handles: Complex disputes $2,500-$10,000, representment review, multi-transaction disputes
+Authority: Issue credits up to $5,000, approve chargebacks, accept/reject representment
+SLA: Case review within 48 hours of escalation
+Escalation Trigger: Amount exceeds $10,000, legal threat, regulatory complaint, suspected organized fraud
+
+1.3 Tier 3: Dispute Operations Supervisor
+Handles: High-value disputes $10,000-$50,000, regulatory complaints, complex merchant disputes
+Authority: Issue credits up to $25,000, override standard procedures with documentation, escalate to legal
+SLA: Case review within 24 hours of escalation
+Escalation Trigger: Amount exceeds $50,000, media involvement, potential litigation, systemic issues
+
+1.4 Tier 4: Dispute Resolution Manager / Director
+Handles: Critical disputes exceeding $50,000, C-suite consumer complaints, regulatory examination findings
+Authority: Full credit authority, policy exceptions, settlement negotiations
+SLA: Same business day response
+Escalation Trigger: Board-level reporting required, enterprise risk implications
+
+1.5 Special Investigations Unit (SIU)
+Handles: Suspected first-party fraud, organized fraud rings, employee fraud, account takeover schemes
+Authority: Account suspension, law enforcement referral, SAR filing, criminal prosecution referral
+SLA: Case intake within 4 hours, active investigation within 24 hours
+Trigger: Friendly fraud indicators (see POL-DRP-001 Section 5.4), multiple related accounts, dollar amount exceeding $25,000 in aggregate
+
+==========================================================================
+2. SERVICE LEVEL AGREEMENTS (SLAs)
+==========================================================================
+
+2.1 Regulatory SLAs (Non-Negotiable)
+
+Regulation E Disputes:
+  - Acknowledgment: Within 1 business day (Company standard exceeds regulatory requirement)
+  - Investigation completion: 10 business days OR provisional credit issued
+  - Extended investigation: 45 calendar days (90 days for POS, foreign, new accounts)
+  - Provisional credit: Within 10 business days if investigation not complete
+  - Resolution notification: Within 3 business days of determination
+  - Provisional credit reversal notice: 5 business days before reversal
+
+Regulation Z Disputes:
+  - Written acknowledgment: Within 30 calendar days (Company target: 5 business days)
+  - Investigation and resolution: Within 2 billing cycles, maximum 90 calendar days
+  - Resolution notification: Within 3 business days of determination
+
+2.2 Operational SLAs (Company Standards)
+
+Category                        | Target      | Maximum     | Measurement
+Initial case triage              | 4 hours     | 24 hours    | Time from intake to analyst assignment
+Customer callback (if requested) | 4 hours     | 8 hours     | Time from request to contact
+Evidence request to merchant     | 2 days      | 5 days      | Time from case assignment to outreach
+Chargeback filing               | 5 days      | 10 days     | Time from investigation completion
+Representment review            | 3 days      | 5 days      | Time from representment receipt
+Credit posting                  | 1 day       | 2 days      | Time from approval to account posting
+Resolution letter               | 2 days      | 3 days      | Time from resolution to notification
+
+2.3 SLA Monitoring and Reporting
+
+Daily:
+  - Cases approaching SLA deadline (72-hour warning)
+  - Cases exceeding SLA (immediate supervisor notification)
+  - Provisional credit queue (10-day deadline tracking)
+
+Weekly:
+  - SLA compliance rate by team and individual analyst
+  - Average resolution time by dispute category
+  - Aging report for open cases
+
+Monthly:
+  - SLA compliance trends and root cause analysis for breaches
+  - Staffing adequacy assessment based on case volume and SLA performance
+  - Regulatory deadline compliance audit
+
+==========================================================================
+3. ESCALATION PROCEDURES
+==========================================================================
+
+3.1 Standard Escalation Process
+  1. Analyst documents reason for escalation in case notes
+  2. Analyst selects appropriate escalation tier
+  3. System automatically assigns to next available resource at escalation tier
+  4. Escalation notification sent to receiving tier
+  5. Receiving analyst acknowledges within SLA timeframe
+  6. Original analyst remains as secondary contact for case continuity
+
+3.2 Emergency Escalation Process (Skip-Level)
+Used when: Consumer safety concern, active media inquiry, regulatory examiner request, or imminent legal deadline.
+  1. Contact Dispute Operations Manager directly (phone or Slack)
+  2. Manager assesses and engages appropriate resources within 1 hour
+  3. Incident report filed within 24 hours of resolution
+
+3.3 Cross-Functional Escalation
+When dispute requires input from other departments:
+  - Legal Department: Subpoena response, litigation hold, contract interpretation
+  - Compliance Department: Regulatory inquiry response, policy interpretation
+  - Fraud Operations: Suspected fraud pattern, SAR determination
+  - Customer Experience: High-profile complaint, social media complaint
+  - Information Security: Data breach or account compromise
+
+==========================================================================
+4. ESCALATION FOR HIGH-VALUE ACCOUNTS
+==========================================================================
+
+4.1 Premium Account Holders (Platinum, Black Card, Private Client)
+  - Automatic Tier 2 assignment regardless of dispute amount
+  - Dedicated phone line for dispute status inquiries
+  - Expedited investigation timeline (target 50% of standard SLA)
+  - Relationship manager notified of dispute filing
+  - Personal follow-up call upon resolution
+
+4.2 Commercial and Business Accounts
+  - Separate dispute team with commercial transaction expertise
+  - Higher credit authority limits (Tier 1: $2,000, Tier 2: $15,000)
+  - Consideration of business impact in resolution timing
+  - Account manager involvement for disputes with strategic vendors
+
+==========================================================================
+5. SLA BREACH CONSEQUENCES
+==========================================================================
+
+5.1 Internal Consequences
+  - First SLA breach: Documented coaching conversation
+  - Second SLA breach within 30 days: Written performance notice
+  - Third SLA breach within 60 days: Performance improvement plan
+  - Chronic SLA breaches: Reassignment or disciplinary action
+
+5.2 Regulatory Consequences
+  - Regulation E provisional credit deadline breach: Automatic credit issuance plus documentation
+  - Regulation Z investigation deadline breach: Mandatory credit issuance and case review
+  - Pattern of regulatory SLA breaches: Compliance department notification and corrective action plan
+  - Regulatory examination findings: Board reporting and remediation tracking
+
+==========================================================================
+END OF DOCUMENT
+Contact: dispute-ops@acmefinancial.com
+Next Review Date: January 15, 2026
+==========================================================================

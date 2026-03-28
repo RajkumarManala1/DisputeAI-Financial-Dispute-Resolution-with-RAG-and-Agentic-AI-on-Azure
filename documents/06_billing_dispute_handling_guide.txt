@@ -1,0 +1,171 @@
+ACME FINANCIAL SERVICES — OPERATIONAL GUIDE
+Document ID: OG-BILL-001
+Title: Billing Dispute Handling Guide
+Version: 2.3
+Effective Date: February 15, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes
+
+==========================================================================
+1. BILLING DISPUTE TYPES AND HANDLING PROCEDURES
+==========================================================================
+
+1.1 Duplicate Charges (BILLING-DUPLICATE)
+
+Definition: The same transaction appears on the consumer's statement more than once.
+
+Identification Criteria:
+  - Same merchant name and dollar amount appearing twice or more
+  - Transactions posted on the same date or within 1-2 days of each other
+  - Same authorization code on both transactions (definitive indicator)
+
+Investigation Steps:
+  1. Compare transaction authorization codes — if identical, confirmed duplicate
+  2. If authorization codes differ, verify with merchant whether two separate purchases occurred
+  3. Review POS terminal records for timing of transactions
+  4. Check if consumer made multiple purchases (e.g., two separate visits same day)
+
+Resolution:
+  - If confirmed duplicate: Issue immediate credit for the duplicate charge, file chargeback (Visa 12.6 / MC 4834)
+  - If not duplicate: Notify consumer with explanation showing distinct transactions
+
+Typical Resolution Time: 3-5 business days
+
+1.2 Wrong Amount Charged (BILLING-WRONG-AMOUNT)
+
+Definition: The charged amount differs from the amount the consumer agreed to pay.
+
+Investigation Steps:
+  1. Obtain receipt or purchase confirmation from consumer
+  2. Compare receipt amount to posted transaction amount
+  3. Request signed receipt from merchant through acquirer
+  4. Check for added gratuity, tax, or service charges not disclosed
+  5. Verify currency conversion rates if foreign transaction
+
+Resolution:
+  - If amount discrepancy confirmed: Credit the difference, file chargeback (Visa 12.5 / MC 4831)
+  - If amount is correct: Explain additional charges (tax, tip, fees) to consumer
+
+Typical Resolution Time: 5-10 business days
+
+1.3 Goods or Services Not Received (BILLING-NOT-RECEIVED)
+
+Definition: Consumer paid for goods or services that were never delivered.
+
+Investigation Steps:
+  1. Confirm expected delivery date with consumer
+  2. Allow 15 calendar days past expected delivery before filing chargeback
+  3. Verify shipping status with merchant (tracking number, carrier records)
+  4. For digital goods: Check email delivery records, download logs
+  5. For services: Verify scheduled date and whether service was performed
+  6. Confirm consumer has not already received a refund from merchant
+
+Special Considerations:
+  - Airline tickets: No chargeback for flight cancellations if airline offers credit/rebooking
+  - Pre-orders: Wait until expected delivery date before investigating
+  - Custom/made-to-order: Allow reasonable manufacturing time
+  - Events: Cancelled events require merchant refund first unless merchant is insolvent
+
+Resolution:
+  - If non-receipt confirmed: Full credit, file chargeback (Visa 13.1 / MC 4855)
+  - If delivery confirmed: Provide tracking evidence to consumer
+
+Typical Resolution Time: 10-15 business days
+
+1.4 Goods Not as Described (BILLING-NOT-AS-DESCRIBED)
+
+Definition: Goods or services received differ materially from the merchant's description.
+
+Investigation Steps:
+  1. Obtain detailed description of what consumer expected vs. what was received
+  2. Request merchant's product listing, advertisement, or contract
+  3. Request photos of received goods from consumer (if physical product)
+  4. Verify whether consumer attempted to return or resolve with merchant
+  5. Assess whether difference is material (significant) or cosmetic (minor)
+
+Material Difference Examples:
+  - Wrong item shipped entirely
+  - Significantly different quality (e.g., advertised as genuine leather, received synthetic)
+  - Missing major components or features
+  - Item damaged beyond use on arrival
+  - Service fundamentally different from what was contracted
+
+NOT Material Difference:
+  - Minor color variation from website image
+  - Slight size difference within manufacturing tolerance
+  - Packaging different from advertisement
+  - Subjective dissatisfaction with quality meeting advertised specifications
+
+Resolution:
+  - If material difference confirmed: Full or partial credit, file chargeback (Visa 13.3 / MC 4853)
+  - If not material: Advise consumer of return options with merchant
+
+Typical Resolution Time: 10-20 business days
+
+1.5 Recurring Charge After Cancellation (BILLING-CANCELLED)
+
+Definition: A recurring charge continues to post after the consumer cancelled the subscription or service.
+
+Investigation Steps:
+  1. Obtain cancellation confirmation from consumer (email, confirmation number, screenshot)
+  2. If no confirmation available: Verify cancellation attempt date and method
+  3. Review recurring charge history on the account
+  4. Determine if the charge is within a trial-to-paid conversion window
+  5. Check merchant terms for cancellation notice requirements
+  6. Verify whether merchant was notified per their cancellation policy
+
+Resolution:
+  - If cancellation confirmed: Credit all post-cancellation charges, file chargeback (Visa 13.2 / MC 4841)
+  - Block future charges from that merchant if consumer requests
+  - If cancellation not confirmed: Assist consumer in cancelling with merchant, monitor for future charges
+
+Typical Resolution Time: 5-10 business days
+
+1.6 Credit Not Posted (BILLING-CREDIT-NOT-POSTED)
+
+Definition: Merchant agreed to issue a refund or credit, but it has not appeared on the consumer's statement.
+
+Investigation Steps:
+  1. Obtain evidence of merchant's credit promise (email, receipt, return confirmation)
+  2. Allow 15 calendar days from merchant's credit promise for processing
+  3. Verify credit has not posted under a different merchant name
+  4. Contact merchant to verify credit was processed and obtain ARN (Acquirer Reference Number)
+  5. If credit was processed by merchant, trace through payment network
+
+Resolution:
+  - If merchant confirms credit issued but not received: File chargeback (Visa 13.6 / MC 4860)
+  - If merchant has not issued credit: File chargeback with evidence of credit promise
+  - If credit is in processing: Advise consumer of expected posting date
+
+Typical Resolution Time: 10-15 business days
+
+==========================================================================
+2. BILLING DISPUTE ESCALATION TRIGGERS
+==========================================================================
+
+Escalate to senior analyst or supervisor when:
+  - Dispute amount exceeds $5,000
+  - Consumer is a premium or high-value account holder
+  - Merchant is a large strategic partner of the Company
+  - Consumer has filed 3 or more disputes in 6 months (potential friendly fraud)
+  - Legal action threatened by consumer or merchant
+  - Media inquiry related to the dispute
+  - Regulatory complaint filed with CFPB, OCC, or state attorney general
+
+==========================================================================
+3. MERCHANT COMMUNICATION STANDARDS
+==========================================================================
+
+When contacting merchants during billing dispute investigations:
+  - Identify yourself as a representative of Acme Financial Services
+  - Reference the transaction date, amount, and last 4 digits of the card number
+  - Do NOT disclose the cardholder's full name, address, or account number
+  - Document the merchant contact's name, title, and response
+  - Follow up in writing if merchant provides verbal resolution
+  - Allow merchant 10 business days to respond before proceeding with chargeback
+
+==========================================================================
+END OF DOCUMENT
+Contact: billing-disputes@acmefinancial.com
+Next Review Date: February 15, 2026
+==========================================================================

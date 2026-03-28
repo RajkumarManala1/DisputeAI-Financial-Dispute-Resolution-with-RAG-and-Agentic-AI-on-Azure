@@ -1,0 +1,134 @@
+ACME FINANCIAL SERVICES — POLICY DOCUMENT
+Document ID: POL-PC-001
+Title: Provisional Credit Policy
+Version: 3.0
+Effective Date: February 1, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes & Finance
+
+==========================================================================
+1. PROVISIONAL CREDIT OVERVIEW
+==========================================================================
+
+Provisional credit (also known as temporary credit or conditional credit) is a temporary credit issued to the consumer's account during the investigation period. It ensures the consumer has access to disputed funds while the investigation is ongoing.
+
+1.1 Regulatory Basis
+Regulation E (Section 1005.11(c)(2)): Requires provisional credit within 10 business days if the investigation is not completed. The provisional credit must include the disputed amount plus any interest, fees, or charges that accrued as a result of the error.
+
+Regulation Z: Does not require provisional credit, but prohibits collection of the disputed amount during investigation. Company policy may issue voluntary provisional credit for Regulation Z disputes at management discretion.
+
+1.2 Company Policy Enhancement
+The Company issues provisional credit for ALL Regulation E disputes that cannot be resolved within 10 business days, without exception. For Regulation Z disputes, provisional credit may be issued at Tier 2 analyst discretion for disputes exceeding $1,000 when the investigation is expected to exceed 30 days.
+
+==========================================================================
+2. PROVISIONAL CREDIT ELIGIBILITY
+==========================================================================
+
+2.1 Automatic Eligibility (Regulation E)
+All Regulation E disputes receive provisional credit on business day 10 if:
+  - The investigation is not completed by business day 10
+  - The consumer's claim is not clearly frivolous or patently false
+  - The consumer has not withdrawn the dispute
+
+2.2 Discretionary Eligibility (Regulation Z and Company Policy)
+Provisional credit may be issued before the regulatory deadline when:
+  - Consumer demonstrates financial hardship due to the disputed charge
+  - Dispute amount exceeds $2,500 and investigation will be lengthy
+  - Consumer is a premium account holder (auto-approve up to $10,000)
+  - Multiple disputes pending for the same consumer (aggregate impact)
+
+2.3 Provisional Credit Exclusions
+Provisional credit is NOT issued when:
+  - Investigation is completed within the required timeframe
+  - Consumer's claim is clearly unfounded based on initial evidence
+  - Consumer has been identified as a repeat abuser of the dispute process (SIU referral required)
+  - Account is in collections, charged off, or closed (special handling required)
+
+==========================================================================
+3. PROVISIONAL CREDIT AMOUNTS
+==========================================================================
+
+3.1 Standard Calculation
+Provisional credit amount = Disputed transaction amount + related finance charges + related fees
+
+Example:
+  Disputed transaction: $500.00
+  Finance charges on disputed amount: $12.50
+  Late fee triggered by disputed amount: $39.00
+  Total provisional credit: $551.50
+
+3.2 Partial Provisional Credit
+If the consumer disputes only a portion of a transaction (e.g., wrong amount charged), the provisional credit equals only the disputed difference.
+
+Example:
+  Transaction amount: $200.00
+  Consumer states correct amount is $150.00
+  Provisional credit: $50.00 (difference only)
+
+3.3 Multiple Transaction Disputes
+When the consumer disputes multiple transactions in a single case:
+  - Issue one provisional credit for the total disputed amount
+  - Document each individual transaction in the provisional credit memo
+  - If partial resolution occurs, adjust provisional credit accordingly
+
+==========================================================================
+4. PROVISIONAL CREDIT REVERSAL
+==========================================================================
+
+4.1 Grounds for Reversal
+Provisional credit is reversed when:
+  - Investigation determines no error occurred
+  - Consumer withdraws the dispute
+  - Consumer fails to provide requested documentation within 10 business days (and documentation is critical to the claim)
+
+4.2 Reversal Notification Requirements
+Before reversing provisional credit, the Company must:
+  - Send written notice to the consumer
+  - Provide the date the reversal will occur (minimum 5 business days after notice)
+  - Explain why the provisional credit is being reversed
+  - Include the investigation findings and conclusion
+  - Inform the consumer of their right to request supporting documentation
+
+4.3 Reversal Process
+  Day 0: Investigation completed, no error found
+  Day 1: Resolution letter and reversal notice sent to consumer
+  Day 1-5: 5-business-day waiting period
+  Day 6: Provisional credit reversed from account
+  Day 6: Any finance charges and fees reimposed
+  Day 7: Updated statement reflects reversal
+
+4.4 Reversal Impact on Account
+  - Account balance increases by the reversed amount
+  - Minimum payment recalculated to include reversed amount
+  - Finance charges resume on the reversed amount from the reversal date
+  - If reversal causes overlimit condition, suppress overlimit fee for one billing cycle
+
+==========================================================================
+5. FINANCIAL CONTROLS AND REPORTING
+==========================================================================
+
+5.1 Provisional Credit Reserve
+The Finance Department maintains a reserve for outstanding provisional credits:
+  - Reserve calculated as: Total outstanding provisional credits × (1 - expected win rate)
+  - Updated monthly based on current provisional credit exposure
+  - Win rate calculated from trailing 12-month dispute resolution data
+  - Current expected win rate: 72% (meaning 28% of provisional credits expected to reverse)
+
+5.2 Aging Monitoring
+  - Provisional credits outstanding 30+ days: Weekly management review
+  - Provisional credits outstanding 60+ days: Escalation to Tier 3
+  - Provisional credits outstanding 90+ days: Mandatory resolution within 5 business days
+
+5.3 Monthly Reporting
+  - Total provisional credits issued (count and dollar amount)
+  - Total provisional credits reversed
+  - Total provisional credits made permanent
+  - Average provisional credit duration
+  - Provisional credit exposure by dispute category
+  - Provisional credit reserve adequacy assessment
+
+==========================================================================
+END OF DOCUMENT
+Contact: dispute-finance@acmefinancial.com
+Next Review Date: February 1, 2026
+==========================================================================

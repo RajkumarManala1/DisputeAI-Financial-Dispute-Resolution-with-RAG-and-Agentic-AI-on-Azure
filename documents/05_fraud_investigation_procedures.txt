@@ -1,0 +1,175 @@
+ACME FINANCIAL SERVICES — STANDARD OPERATING PROCEDURE
+Document ID: SOP-FRAUD-001
+Title: Fraud Investigation Procedures
+Version: 3.5
+Effective Date: January 20, 2025
+Classification: Internal Use Only — Sensitive
+Department: Fraud Operations & Special Investigations Unit (SIU)
+
+==========================================================================
+1. FRAUD CLASSIFICATION FRAMEWORK
+==========================================================================
+
+1.1 Third-Party Fraud (External)
+Fraud committed by an individual who is NOT the legitimate account holder.
+
+Types:
+  - Card-Present Fraud: Physical card stolen, lost, or counterfeited
+  - Card-Not-Present Fraud: Card number used for online, phone, or mail order transactions without physical card
+  - Account Takeover (ATO): Unauthorized access to account through compromised credentials, SIM swapping, phishing, or social engineering
+  - New Account Fraud: Account opened using stolen or synthetic identity
+  - Application Fraud: Fraudulent application using real consumer's identity without consent
+
+1.2 First-Party Fraud (Friendly Fraud)
+Fraud committed by the legitimate account holder or someone acting with their knowledge.
+
+Types:
+  - Buyer's Remorse: Cardholder made a legitimate purchase but wants a refund without returning merchandise
+  - Family Fraud: Unauthorized use by a family member or household member known to the cardholder
+  - Chargeback Abuse: Systematic filing of false disputes to obtain refunds while retaining goods or services
+  - Bust-Out Fraud: Building credit history then maxing out accounts with no intent to repay
+
+==========================================================================
+2. FRAUD INVESTIGATION WORKFLOW
+==========================================================================
+
+2.1 Tier 1 Investigation (Automated — Immediate)
+Automated systems perform initial fraud screening:
+  - Transaction velocity checks: More than 5 transactions in 10 minutes triggers alert
+  - Geographic velocity: Transactions in different cities within impossible travel time
+  - Amount anomaly: Transaction exceeds 3x average transaction amount
+  - Merchant category anomaly: First-time transaction in high-risk MCC codes
+  - Device fingerprint mismatch: Login from unrecognized device or IP
+  - AVS/CVV mismatch: Address or security code does not match records
+
+Actions: Automatic block, SMS/push notification to cardholder, case created in fraud queue.
+
+2.2 Tier 2 Investigation (Analyst Review — Day 1-5)
+Fraud analyst performs detailed review:
+  - Pull full transaction history for 90-day lookback period
+  - Cross-reference disputed transactions with cardholder's known patterns
+  - Review authentication records: PIN, chip, 3D Secure, biometric
+  - Analyze device and IP data: Device ID, IP geolocation, browser fingerprint
+  - Check if card was present or used for contactless at the time of disputed transactions
+  - Review merchant data: merchant legitimacy, chargeback history, known fraud patterns
+  - Contact cardholder for additional information if needed
+
+Decision Points:
+  - CONFIRMED FRAUD → Proceed with resolution, block card, issue replacement
+  - SUSPECTED FRIENDLY FRAUD → Escalate to Tier 3 (SIU)
+  - INSUFFICIENT EVIDENCE → Request additional documentation, extend investigation
+
+2.3 Tier 3 Investigation (SIU — Day 5-30)
+Special Investigations Unit handles complex cases:
+  - Account takeover investigations requiring coordination with law enforcement
+  - Organized fraud ring investigations
+  - First-party fraud with dollar amounts exceeding $5,000
+  - Repeat fraud claimants (3+ claims in 12 months)
+  - Cases referred by Compliance for regulatory concerns
+
+SIU Investigation Includes:
+  - Deep forensic analysis of transaction patterns
+  - IP and device correlation across multiple accounts
+  - Social media and open-source intelligence review
+  - Coordination with merchant's fraud department
+  - Law enforcement referral if criminal activity confirmed
+  - SAR (Suspicious Activity Report) filing if applicable
+
+==========================================================================
+3. FRAUD INDICATORS AND RED FLAGS
+==========================================================================
+
+3.1 Account Takeover Indicators
+  - Recent password or email change followed by high-value transactions
+  - Login from new device in new geography
+  - Multiple failed login attempts followed by successful login
+  - Change of mailing address followed by card replacement request
+  - Removal of transaction alerts or notifications
+  - Addition of new authorized user not matching household profile
+
+3.2 Friendly Fraud Indicators
+  - Cardholder has history of multiple disputes resolved in their favor
+  - Disputed transactions at merchants where cardholder has established history
+  - Cardholder initially confirmed transaction in customer service call, later filed dispute
+  - Digital goods or services that cannot be physically returned
+  - Dispute filed after merchant's return window expired
+  - Cardholder's shipping address matches delivery address on disputed e-commerce order
+  - High-value dispute filed immediately after receiving goods (no attempt to resolve with merchant)
+
+3.3 Synthetic Identity Indicators
+  - SSN issued recently or not matching age profile
+  - Address associated with multiple unrelated credit applications
+  - Authorized user added to account within 30 days of opening
+  - Rapid credit utilization after period of building history
+  - No utility or phone records at listed address
+
+==========================================================================
+4. CARD BLOCKING AND REPLACEMENT
+==========================================================================
+
+4.1 Immediate Card Block
+Block the card immediately when:
+  - Cardholder reports card lost or stolen
+  - Unauthorized transactions confirmed on the account
+  - Account takeover indicators are present
+  - Fraud monitoring system triggers high-confidence alert
+
+4.2 Card Replacement
+  - Issue replacement card within 2 business days of blocking
+  - New card number, new CVV, new expiration date
+  - Transfer recurring merchant payments to new card (Visa Account Updater / Mastercard ABU)
+  - Notify cardholder of recurring payments that may be affected
+  - Expedited shipping available for high-value accounts
+
+4.3 Account Monitoring Post-Fraud
+  - Enhanced monitoring for 90 days post-incident
+  - Lower transaction velocity thresholds during monitoring period
+  - Mandatory 3D Secure enrollment for online transactions
+  - Weekly account activity review by fraud analyst
+
+==========================================================================
+5. FRAUD LOSS RECOVERY
+==========================================================================
+
+5.1 Chargeback Recovery
+  - File chargebacks for confirmed fraud within network timeframes
+  - Target chargeback recovery rate: 70% of gross fraud losses
+  - Prioritize high-dollar chargebacks ($500+) for expedited processing
+
+5.2 Insurance Recovery
+  - File claims under fraud loss insurance policy for losses exceeding $10,000
+  - Annual deductible: $250,000
+  - Coverage limit: $50 million per year
+
+5.3 Law Enforcement Recovery
+  - Coordinate with law enforcement on cases exceeding $25,000
+  - Support prosecution efforts with transaction records and evidence
+  - Seek restitution through criminal proceedings when possible
+
+==========================================================================
+6. FRAUD REPORTING OBLIGATIONS
+==========================================================================
+
+6.1 Suspicious Activity Reports (SARs)
+File SAR with FinCEN within 30 calendar days when:
+  - Known or suspected criminal activity involving $5,000 or more
+  - Transactions designed to evade reporting requirements
+  - Patterns consistent with money laundering, terrorist financing, or fraud schemes
+  - No filing required for individual credit card fraud below $25,000 (unless part of larger pattern)
+
+6.2 Card Network Reporting
+  - Report confirmed fraud to Visa CAMS and Mastercard SAFE within required timeframes
+  - Submit Fraud Notification Forms for all confirmed unauthorized transactions
+  - Report compromised account data to the card network and acquiring bank
+
+6.3 Consumer Notification
+  - Notify affected consumers of confirmed fraud within 5 business days
+  - Provide identity theft resources and credit monitoring if account information was compromised
+  - Offer free credit report access for 12 months post-incident
+  - Provide fraud affidavit forms as needed for consumer's records
+
+==========================================================================
+END OF DOCUMENT
+Contact: fraud-ops@acmefinancial.com
+Next Review Date: January 20, 2026
+==========================================================================

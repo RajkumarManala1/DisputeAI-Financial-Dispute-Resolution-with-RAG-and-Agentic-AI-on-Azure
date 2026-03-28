@@ -1,0 +1,171 @@
+ACME FINANCIAL SERVICES — STANDARD OPERATING PROCEDURE
+Document ID: SOP-EVID-001
+Title: Evidence Collection Standards for Dispute Investigation
+Version: 2.1
+Effective Date: March 1, 2025
+Classification: Internal Use Only
+Department: Consumer Disputes & Compliance
+
+==========================================================================
+1. EVIDENCE COLLECTION PRINCIPLES
+==========================================================================
+
+1.1 Purpose
+Evidence collection supports fair, thorough, and defensible dispute investigations. All evidence must be collected, documented, and preserved in a manner that:
+  - Supports the investigation conclusion (whether in consumer's or Company's favor)
+  - Meets regulatory standards for Regulation E and Regulation Z investigations
+  - Withstands scrutiny in regulatory examinations and potential litigation
+  - Complies with data privacy and security requirements
+
+1.2 Evidence Standards
+  - Relevance: Evidence must directly relate to the disputed transaction
+  - Authenticity: Evidence must be verifiable and from a reliable source
+  - Completeness: Collect all reasonably available evidence, not just evidence supporting one conclusion
+  - Timeliness: Evidence must be collected within investigation timeframes
+  - Documentation: All evidence must be logged in the Case Management System with metadata
+
+==========================================================================
+2. EVIDENCE REQUIREMENTS BY DISPUTE CATEGORY
+==========================================================================
+
+2.1 Unauthorized Transactions (UNAUTH)
+
+Required Evidence:
+  - Transaction authorization records (PIN entry, chip read, contactless tap, 3D Secure)
+  - Card status at time of transaction (active, blocked, reported lost/stolen)
+  - Consumer's written or verbal statement of non-authorization
+  - Last known legitimate transaction by consumer (timeline analysis)
+
+Supplementary Evidence:
+  - IP address and device fingerprint for CNP transactions
+  - Geolocation data: consumer's phone location vs. transaction location
+  - Merchant CCTV footage request (if card-present transaction)
+  - Consumer's travel history and transaction patterns
+  - Police report (requested but not required per Regulation E)
+  - EMV chip authentication data vs. magnetic stripe fallback
+
+Analysis Techniques:
+  - Velocity analysis: Number of transactions in time window
+  - Geographic analysis: Distance between consecutive transactions
+  - Behavioral analysis: Merchant types, amounts, and times vs. consumer's established pattern
+  - Device analysis: Known vs. unknown devices for online transactions
+
+2.2 Billing Disputes — Not Received (BILLING-NOT-RECEIVED)
+
+Required Evidence:
+  - Consumer's statement of non-receipt with expected delivery date
+  - Merchant's shipping records and tracking information
+  - Carrier delivery confirmation (signature, photo, GPS coordinates)
+
+Supplementary Evidence:
+  - Merchant's shipping policy and estimated delivery timeframes
+  - Consumer's communication with merchant regarding non-receipt
+  - Alternative delivery address verification (neighbor, office, locker)
+  - History of non-receipt claims at consumer's address
+
+Decision Framework:
+  - Tracking shows "delivered" with signature: Investigate further before resolving in consumer's favor
+  - Tracking shows "delivered" without signature: Consumer's statement generally prevails
+  - No tracking available: Resolve in consumer's favor
+  - Tracking shows "in transit" past expected date: Wait 5 additional business days, then resolve
+
+2.3 Billing Disputes — Not as Described (BILLING-NOT-AS-DESCRIBED)
+
+Required Evidence:
+  - Consumer's detailed description of what was received vs. expected
+  - Merchant's product description or advertisement (screenshot, listing page)
+  - Photos of received merchandise from consumer
+
+Supplementary Evidence:
+  - Merchant's return policy and whether consumer attempted return
+  - Communication between consumer and merchant regarding the issue
+  - Independent assessment of product quality (if high-value item)
+  - Comparison with product reviews or third-party descriptions
+
+Materiality Assessment:
+  - Document specifically how the product differs from the description
+  - Minor cosmetic differences are not material defects
+  - Functional differences that prevent intended use are material
+  - If consumer used the product extensively before disputing, claim may be weakened
+
+2.4 Billing Disputes — Cancelled Recurring (BILLING-CANCELLED)
+
+Required Evidence:
+  - Consumer's cancellation confirmation (email, screenshot, confirmation number)
+  - Date and method of cancellation
+  - Merchant's cancellation policy and required notice period
+  - Recurring charge history showing pre- and post-cancellation charges
+
+Supplementary Evidence:
+  - Consumer's communication with merchant requesting cancellation
+  - Merchant's terms of service regarding auto-renewal
+  - FTC or state enforcement actions against the merchant
+  - Consumer's bank records showing prior successful cancellation of other services
+
+2.5 Fraud Claims (FRAUD)
+
+Required Evidence:
+  - Consumer's fraud affidavit or written statement
+  - Transaction records for all disputed transactions
+  - Account security audit: recent password changes, MFA status, login history
+
+Supplementary Evidence:
+  - Dark web monitoring results for consumer's credentials
+  - Known data breach exposure for consumer's email or card number
+  - Consumer's identity theft report from identitytheft.gov (FTC)
+  - Credit bureau fraud alerts or security freezes in place
+  - Law enforcement report number
+
+==========================================================================
+3. EVIDENCE DOCUMENTATION STANDARDS
+==========================================================================
+
+3.1 Case Management System Requirements
+All evidence must be uploaded to the Case Management System with:
+  - Date and time evidence was obtained
+  - Source of evidence (consumer, merchant, payment processor, internal system)
+  - Evidence type classification (document, image, data record, communication)
+  - Summary description of what the evidence shows
+  - Analyst name who collected/reviewed the evidence
+
+3.2 Evidence Integrity
+  - Original documents preserved (no editing or modification)
+  - Screenshots include URL bar and timestamp
+  - Audio recordings of consumer calls tagged with case ID
+  - System-generated records exported with metadata intact
+  - Chain of custody documented for physical evidence (rare cases)
+
+3.3 Evidence Retention
+  - All dispute evidence retained for 7 years from case resolution date
+  - Evidence stored in encrypted, access-controlled document management system
+  - Retention period aligns with regulatory requirements and statute of limitations
+  - Evidence destruction only through approved records management process
+
+==========================================================================
+4. EVIDENCE COLLECTION FROM THIRD PARTIES
+==========================================================================
+
+4.1 Merchant Evidence Requests
+  - Submit through acquirer/payment processor per network rules
+  - Allow 10-15 business days for merchant response
+  - Document non-response as evidence (merchant failed to provide evidence)
+  - Cannot require consumer to obtain evidence from merchant
+
+4.2 Payment Processor Records
+  - Authorization logs with timestamps and response codes
+  - Settlement records and batch details
+  - 3D Secure authentication results
+  - AVS and CVV verification results
+  - Network-level fraud scoring data
+
+4.3 Law Enforcement Records
+  - Request through formal channels only
+  - Police reports: consumer may provide voluntarily
+  - Cannot require police report as condition of investigation
+  - Law enforcement subpoenas: coordinate with Legal Department
+
+==========================================================================
+END OF DOCUMENT
+Contact: dispute-evidence@acmefinancial.com
+Next Review Date: March 1, 2026
+==========================================================================

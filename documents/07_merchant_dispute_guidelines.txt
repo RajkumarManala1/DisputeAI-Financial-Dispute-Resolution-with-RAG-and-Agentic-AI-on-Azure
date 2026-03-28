@@ -1,0 +1,145 @@
+ACME FINANCIAL SERVICES — OPERATIONAL GUIDE
+Document ID: OG-MERCH-001
+Title: Merchant Dispute Guidelines
+Version: 2.0
+Effective Date: March 1, 2025
+Classification: Internal Use Only
+Department: Merchant Relations & Dispute Operations
+
+==========================================================================
+1. MERCHANT-SIDE DISPUTE RESOLUTION
+==========================================================================
+
+1.1 Good Faith Resolution Requirement
+Before filing a chargeback, the Company encourages consumers to attempt resolution directly with the merchant. For disputes under Regulation Z Section 1026.12(c), the consumer must demonstrate a good-faith effort to resolve with the merchant before asserting claims against the Company.
+
+Good faith effort includes:
+  - At least one documented contact attempt (phone, email, or in-person)
+  - Allowing the merchant a reasonable time to respond (minimum 10 business days)
+  - Following the merchant's published return or dispute policy
+  - Providing the merchant an opportunity to remedy the issue
+
+Exceptions (no good faith effort required):
+  - Unauthorized transactions (fraud)
+  - Merchant is no longer operating or unreachable
+  - Merchant has explicitly refused to resolve
+  - Dispute involves safety concerns (defective product causing harm)
+
+1.2 Merchant Collaboration Program
+The Company maintains direct relationships with high-volume merchants to facilitate faster dispute resolution without chargebacks. Participating merchants include:
+  - Tier 1: Top 100 merchants by transaction volume — direct API integration for real-time dispute resolution
+  - Tier 2: Top 500 merchants — dedicated dispute resolution contact
+  - Tier 3: All other merchants — standard chargeback process
+
+Benefits of merchant collaboration:
+  - Faster resolution (average 3 days vs. 30 days for chargebacks)
+  - Lower processing costs for both parties
+  - Reduced chargeback ratios for merchants
+  - Better consumer experience
+
+==========================================================================
+2. MERCHANT CATEGORY-SPECIFIC GUIDELINES
+==========================================================================
+
+2.1 Travel and Hospitality (MCC 3000-3999, 4411, 4722, 7011, 7033)
+Airlines, hotels, car rentals, travel agencies.
+
+Special Considerations:
+  - Non-refundable bookings: Dispute rights exist even for non-refundable purchases if the service was not provided as described
+  - Airline cancellations: If airline cancels flight, consumer entitled to refund per DOT regulations, not just credit
+  - Hotel disputes: Rate discrepancies, undisclosed resort fees, room not as advertised
+  - Car rental damage charges: Require merchant to provide damage documentation and pre-rental inspection report
+
+Chargeback Window: 120 days from expected service date (not purchase date)
+
+2.2 Subscription and Digital Services (MCC 5815, 5816, 5817, 5818)
+Streaming, software, digital content, online services.
+
+Special Considerations:
+  - Free trial conversions: Merchant must clearly disclose trial terms and conversion date
+  - Auto-renewal: Merchant must provide notice before renewal charge
+  - In-app purchases: Verify whether purchase was authorized by account holder vs. minor child
+  - Digital downloads: Non-receipt is harder to prove; check email delivery and download logs
+
+Cancellation Challenges:
+  - "Dark patterns" in cancellation flows are a valid dispute reason
+  - If merchant makes cancellation unreasonably difficult, chargeback is appropriate
+  - FTC enforcement actions against deceptive cancellation practices support consumer claims
+
+2.3 E-Commerce (MCC 5411, 5912, 5999, and various)
+Online retail purchases.
+
+Special Considerations:
+  - Delivery disputes: Require tracking number and delivery confirmation
+  - "Left at door" delivery: If package marked delivered but consumer claims non-receipt, review delivery photo evidence
+  - International orders: Allow additional shipping time before non-receipt chargeback (30 days minimum)
+  - Drop-shipping: Consumer may receive item from unexpected sender; this is not necessarily fraudulent
+
+2.4 Recurring and Membership Services (MCC 7941, 7997, 7298)
+Gyms, clubs, memberships, ongoing services.
+
+Special Considerations:
+  - Contract terms: Some memberships have minimum commitment periods
+  - Cancellation fees: Early termination fees may be valid charges
+  - Service interruption: If gym/club closed or services unavailable, prorated refund appropriate
+  - Auto-renewal without notice: Valid dispute reason per FTC Restore Online Shoppers' Confidence Act
+
+==========================================================================
+3. HIGH-RISK MERCHANT CATEGORIES
+==========================================================================
+
+The following merchant categories generate disproportionate dispute volumes and require additional scrutiny:
+
+3.1 Online Gambling (MCC 7995)
+  - Verify transaction is legal in consumer's jurisdiction
+  - Self-exclusion disputes: If consumer enrolled in self-exclusion, merchant should not have accepted wager
+  - Chargeback abuse is common — verify consumer did not receive gambling credits or winnings
+
+3.2 Cryptocurrency Exchanges (MCC 6051)
+  - Highly volatile — price changes are not a valid dispute reason
+  - Verify consumer's identity was not compromised
+  - Account takeover is common vector for unauthorized transactions
+
+3.3 Adult Content (MCC 5967)
+  - Privacy concerns — handle with additional discretion
+  - Recurring charges after cancellation are common
+  - Verify consumer was not enrolled without clear consent
+
+3.4 Nutraceuticals and Free Trial Offers (MCC 5122)
+  - "Free trial" with hidden subscription is a common complaint
+  - Verify merchant's disclosure of recurring billing terms
+  - FTC enforcement history against specific merchants is relevant
+
+==========================================================================
+4. MERCHANT REPRESENTMENT EVALUATION
+==========================================================================
+
+When a merchant submits representment evidence, evaluate using the following criteria:
+
+4.1 Strong Merchant Evidence (likely accept representment):
+  - Signed delivery receipt matching cardholder's address
+  - IP address and device ID matching cardholder's known profile
+  - 3D Secure authentication (Verified by Visa / Mastercard SecureCode)
+  - Clear terms and conditions with consumer's digital acceptance timestamp
+  - Prior successful transactions at the same merchant with same card
+  - Consumer's explicit written communication acknowledging the purchase
+
+4.2 Weak Merchant Evidence (likely reject representment):
+  - AVS match only (without additional authentication)
+  - Generic terms and conditions without proof of consumer acceptance
+  - Delivery confirmation to a different address than cardholder's billing address
+  - Screenshots of website without proof consumer viewed them
+  - Unsigned delivery receipt or "left at door" without photo evidence
+  - Merchant's cancellation policy that is unreasonably restrictive
+
+4.3 Documentation Standards
+  - Merchant evidence must be legible and complete
+  - Timestamps must be verifiable and consistent
+  - Evidence must directly relate to the specific disputed transaction
+  - Merchant cannot submit evidence obtained after the chargeback was filed (e.g., post-chargeback delivery attempt)
+
+==========================================================================
+END OF DOCUMENT
+Contact: merchant-relations@acmefinancial.com
+Next Review Date: March 1, 2026
+==========================================================================

@@ -1,0 +1,208 @@
+ACME FINANCIAL SERVICES — QUALITY ASSURANCE DOCUMENT
+Document ID: QA-DSP-001
+Title: Quality Assurance Checklist for Dispute Resolution
+Version: 2.4
+Effective Date: January 1, 2025
+Classification: Internal Use Only
+Department: Dispute Operations Quality Assurance
+
+==========================================================================
+1. QA PROGRAM OVERVIEW
+==========================================================================
+
+1.1 Purpose
+The Quality Assurance program ensures dispute investigations meet regulatory requirements, company standards, and customer experience expectations. QA reviews are conducted on a statistically significant sample of resolved disputes each month.
+
+1.2 Sampling Methodology
+  - Minimum 10% of all resolved disputes reviewed monthly
+  - 100% review for disputes exceeding $10,000
+  - 100% review for disputes denied (resolved against consumer)
+  - Random sampling weighted toward new analysts (first 90 days: 25% sample rate)
+  - All regulatory complaints reviewed regardless of outcome
+
+1.3 Scoring
+Each case is scored on a 100-point scale across five categories:
+  - Regulatory Compliance (30 points)
+  - Investigation Quality (25 points)
+  - Documentation Completeness (20 points)
+  - Customer Communication (15 points)
+  - Timeliness (10 points)
+
+Passing Score: 85 points
+Critical Failure: Any case scoring below 70 points triggers immediate supervisory review
+
+==========================================================================
+2. REGULATORY COMPLIANCE CHECKLIST (30 Points)
+==========================================================================
+
+2.1 Regulation E Compliance (if applicable)
+[ ] Consumer notification received and date documented
+[ ] Applicable regulation correctly identified (Reg E vs. Reg Z)
+[ ] 10-business-day investigation deadline tracked
+[ ] Provisional credit issued within 10 business days if investigation not complete
+[ ] Provisional credit amount includes disputed amount plus related fees and charges
+[ ] Consumer notified of provisional credit in writing
+[ ] Investigation completed within 45 calendar days (or 90 days if extended timeline applies)
+[ ] Extended timeline eligibility verified (new account, POS, foreign transaction)
+[ ] Resolution notification sent within 3 business days
+[ ] If denied: Consumer informed of right to request investigation documents
+[ ] If provisional credit reversed: 5-business-day advance notice provided
+[ ] Consumer liability correctly calculated per Section 1005.6
+
+2.2 Regulation Z Compliance (if applicable)
+[ ] Written billing error notice received from consumer
+[ ] Acknowledgment sent within 30 calendar days
+[ ] Disputed amount not reported as delinquent during investigation
+[ ] No collection activity on disputed amount during investigation
+[ ] Investigation completed within two billing cycles (max 90 days)
+[ ] Resolution notification includes required disclosures
+[ ] If denied: Consumer given 10 days to respond before delinquency reporting
+[ ] Claims and defenses rights properly evaluated (Section 1026.12(c))
+
+2.3 General Regulatory Compliance
+[ ] Correct dispute category assigned
+[ ] Applicable chargeback reason code selected per network rules
+[ ] Chargeback filed within network timeframe
+[ ] No prohibited practices (requiring police report, requiring affidavit as condition)
+[ ] Record retention requirements met
+
+Scoring:
+  - All applicable items checked: 30/30
+  - 1-2 items missed (non-critical): 25/30
+  - Critical item missed (provisional credit, timeline, notification): 0/30 (automatic failure)
+
+==========================================================================
+3. INVESTIGATION QUALITY CHECKLIST (25 Points)
+==========================================================================
+
+3.1 Investigation Thoroughness
+[ ] All relevant evidence collected per SOP-EVID-001
+[ ] Consumer's statement fully documented
+[ ] Transaction records reviewed and analyzed
+[ ] Merchant contacted when appropriate
+[ ] Payment processor records obtained
+[ ] Authentication data reviewed (PIN, chip, 3D Secure, CVV)
+[ ] Consumer's account history and patterns considered
+[ ] Friendly fraud indicators evaluated (see POL-DRP-001 Section 5.4)
+
+3.2 Investigation Impartiality
+[ ] Investigation considered evidence from all parties
+[ ] Resolution is supported by the weight of evidence
+[ ] Analyst did not presume consumer's claim was invalid based solely on authentication
+[ ] Analyst did not presume consumer's claim was valid without verification
+[ ] Conflicting evidence addressed and explained in case notes
+
+3.3 Resolution Appropriateness
+[ ] Resolution outcome is consistent with evidence
+[ ] Resolution outcome is consistent with similar cases
+[ ] Credit amount is correct (full or partial as appropriate)
+[ ] Chargeback filed when appropriate
+[ ] Representment evaluated properly if received
+
+Scoring:
+  - Comprehensive, impartial investigation with supported conclusion: 25/25
+  - Minor gaps in evidence collection: 20/25
+  - Significant investigation gaps affecting conclusion reliability: 10/25
+  - Conclusion not supported by evidence: 0/25
+
+==========================================================================
+4. DOCUMENTATION COMPLETENESS CHECKLIST (20 Points)
+==========================================================================
+
+4.1 Case Notes
+[ ] Initial dispute description accurately recorded
+[ ] All investigation steps documented chronologically
+[ ] Evidence reviewed is listed and summarized
+[ ] Analyst's reasoning for resolution decision documented
+[ ] All consumer contacts documented (date, time, channel, summary)
+[ ] Escalation reasons documented if case was escalated
+[ ] Final resolution and rationale clearly stated
+
+4.2 System Documentation
+[ ] Case status updated at each step
+[ ] Dispute category and subcategory correctly assigned
+[ ] Transaction details match source system records
+[ ] Dollar amounts are accurate throughout the case
+[ ] All dates are accurate (filing date, investigation dates, resolution date)
+[ ] Evidence documents uploaded to case management system
+[ ] Resolution code correctly applied
+
+4.3 Consumer-Facing Documentation
+[ ] Acknowledgment letter sent and copy in case file
+[ ] Provisional credit notification sent and copy in case file (if applicable)
+[ ] Resolution letter sent and copy in case file
+[ ] All letters contain required regulatory disclosures
+[ ] Letters are clear, accurate, and use approved templates
+
+Scoring:
+  - All documentation complete and accurate: 20/20
+  - Minor omissions (non-impactful): 15/20
+  - Significant documentation gaps: 8/20
+  - Critical documentation missing (no resolution letter, no evidence in file): 0/20
+
+==========================================================================
+5. CUSTOMER COMMUNICATION CHECKLIST (15 Points)
+==========================================================================
+
+[ ] Consumer acknowledged within Company SLA (1 business day for Reg E, 5 for Reg Z)
+[ ] Consumer kept informed of investigation status (minimum every 15 business days for extended investigations)
+[ ] Communication tone is professional, empathetic, and clear
+[ ] Consumer's questions were answered completely
+[ ] Resolution explanation is understandable to a non-expert consumer
+[ ] No prohibited phrases used (see CS-COMM-001 Section 4.2)
+[ ] Consumer was informed of their rights (request documents, continued disagreement)
+[ ] If denied: Explanation includes specific reasons, not generic language
+[ ] Callback commitments honored within promised timeframe
+
+Scoring:
+  - Excellent communication throughout case lifecycle: 15/15
+  - Minor communication delays or tone issues: 10/15
+  - Significant communication failures: 5/15
+  - Consumer not notified of resolution or rights: 0/15
+
+==========================================================================
+6. TIMELINESS CHECKLIST (10 Points)
+==========================================================================
+
+[ ] Case triaged within 24 hours of intake
+[ ] Investigation initiated within SLA per OG-ESC-001
+[ ] Provisional credit issued within regulatory deadline (if applicable)
+[ ] Chargeback filed within 5 business days of investigation completion
+[ ] Resolution completed within regulatory deadline
+[ ] Resolution notification sent within 3 business days of determination
+[ ] All SLA milestones met per OG-ESC-001
+
+Scoring:
+  - All deadlines met: 10/10
+  - Minor delays (1-2 days) on non-regulatory deadlines: 7/10
+  - Regulatory deadline missed but no consumer harm: 3/10
+  - Regulatory deadline missed with consumer harm: 0/10
+
+==========================================================================
+7. QA OUTCOMES AND ACTIONS
+==========================================================================
+
+7.1 Score-Based Actions
+  Score 95-100: Exemplary — Share as best practice example
+  Score 85-94:  Passing — Document minor improvement opportunities
+  Score 70-84:  Below Standard — Coaching session required within 5 business days
+  Score Below 70: Critical Failure — Immediate supervisor review, remediation plan required
+
+7.2 Trend Analysis
+QA team conducts monthly trend analysis for:
+  - Common deficiency patterns by analyst, team, and dispute category
+  - Regulatory compliance trends
+  - Training needs identification
+  - Process improvement opportunities
+  - Root cause analysis for critical failures
+
+7.3 Calibration
+  - Monthly QA calibration sessions ensure scoring consistency across QA reviewers
+  - Disputed QA scores reviewed by QA Manager within 5 business days
+  - QA results incorporated into analyst performance reviews
+
+==========================================================================
+END OF DOCUMENT
+Contact: qa-disputes@acmefinancial.com
+Next Review Date: January 1, 2026
+==========================================================================
